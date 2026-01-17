@@ -1,0 +1,40 @@
+.register-page {
+    padding: 30px 20px;
+    overflow-y: auto;
+}
+
+.register-form {
+    margin-top: 30px;
+    padding-bottom: 30px;
+}
+
+.mb-lg {
+    margin-bottom: 24px;
+}
+
+.mt-xl {
+    margin-top: 32px;
+    /* Pushing the button down as per design */
+}
+
+.radio-group-container {
+    margin-top: 20px;
+}
+
+.radio-group-label {
+    display: block;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text-dark);
+    margin-bottom: 12px;
+}
+
+.radio-group-label .required {
+    color: var(--accent-pink);
+    margin-left: 2px;
+}
+
+.radio-options {
+    display: flex;
+    gap: 10px;
+}

@@ -1,0 +1,40 @@
+.welcome-page {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 0 0 30px 0;
+    height: 100vh;
+}
+
+.welcome-content {
+    padding: 20px;
+    width: 100%;
+}
+
+.mb-sm {
+    margin-bottom: 4px;
+    /* Tighter line height feel */
+}
+
+.mb-lg {
+    margin-bottom: 30px;
+}
+
+.heading-lg {
+    font-size: 28px;
+    font-weight: 500;
+    color: var(--text-dark);
+}
+
+.text-body {
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--text-dark);
+    /* It's actually darker in design than gray */
+}
+
+.button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}

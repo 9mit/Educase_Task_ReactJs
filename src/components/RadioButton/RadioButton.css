@@ -1,0 +1,46 @@
+.radio-wrapper {
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+    margin-right: 24px;
+}
+
+.radio-input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.radio-custom {
+    width: 22px;
+    height: 22px;
+    border: 2px solid var(--primary-purple);
+    border-radius: 50%;
+    margin-right: 12px;
+    position: relative;
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+}
+
+.radio-input:checked+.radio-custom {
+    background-color: var(--bg-white);
+    border-color: var(--primary-purple);
+}
+
+.radio-input:checked+.radio-custom::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 12px;
+    height: 12px;
+    background-color: var(--primary-purple);
+    border-radius: 50%;
+}
+
+.radio-label {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--text-dark);
+}

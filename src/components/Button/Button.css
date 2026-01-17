@@ -1,0 +1,49 @@
+.btn {
+    width: 100%;
+    padding: 15px 0;
+    /* Increased height slightly */
+    border: none;
+    border-radius: 6px;
+    font-family: 'Rubik', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    /* Bolder text */
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: var(--primary-purple);
+    color: var(--text-white);
+}
+
+.btn-primary:hover {
+    background-color: #5a24b8;
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+.btn-secondary {
+    background-color: #CEBAFB;
+    /* Brighter light purple match */
+    color: var(--text-dark);
+}
+
+.btn-secondary:hover {
+    background-color: #c0abeb;
+}
+
+.btn-disabled {
+    background-color: #CBCBCB;
+    /* Exact gray from design specs usually */
+    color: var(--text-white);
+    cursor: default;
+}
+
+.btn-disabled:hover {
+    transform: none;
+    box-shadow: none;
+}

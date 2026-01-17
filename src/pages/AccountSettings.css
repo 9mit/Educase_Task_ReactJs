@@ -1,0 +1,84 @@
+.account-page {
+    background-color: var(--bg-light);
+    height: 100vh;
+    overflow: hidden;
+}
+
+.account-header {
+    background-color: var(--bg-white);
+    padding: 24px 20px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.text-large {
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--text-dark);
+}
+
+.profile-section {
+    padding: 24px 20px;
+    /* background-color: var(--bg-light); */
+    /* The design seems to have this on light bg or transparent over the main bg */
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.avatar-wrapper {
+    position: relative;
+    margin-right: 20px;
+}
+
+.avatar-img {
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.camera-badge {
+    position: absolute;
+    bottom: 0px;
+    right: -8px;
+    /* Push it out right like in design */
+    width: 28px;
+    height: 28px;
+    background-color: var(--primary-purple);
+    border-radius: 50%;
+    border: 3px solid var(--bg-white);
+    /* Thicker white border */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.user-name {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text-dark);
+    margin-bottom: 4px;
+}
+
+.user-email {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--text-dark);
+}
+
+.profile-bio {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--text-gray);
+    line-height: 1.5;
+    margin-bottom: 24px;
+}
+
+.section-divider {
+    border-top: 1px dashed #CBCBCB;
+    margin: 0 20px;
+}
